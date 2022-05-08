@@ -37,6 +37,7 @@ Chatter
 * As a logged in user, I can click on the “Post” button to post the text post on my feed.
 * As a new user of the app, when signing up I can add a picture to be saved as my profile picture.
 * As a logged in user, I can click the ‘Save’ button to save my profile. 
+* As a logged in user, I can click my profile picture icon to see my profile. 
 
 From Sprint 1:
 * As an authorised person, I can sign-up to get an account.
@@ -53,6 +54,10 @@ From Sprint 1:
 * Given I am a logged-in user, when I click the "Post" button then the text post should be uploaded to my feed.
 * Given I am a new user of the app, after signing up, I should be able to put in a profile picture. 
 * Given I am a logged-in user of the app, after updating my profile I can press the ‘Save’ button to save my profile.
+* Given I am a logged-in user , when I click on my profile picture icon I should be able to see my profile.
+
+
 From Sprint 1:
+
 * Given I am an authorized user when I click on "forget password" then I can change my password.
 * Given I am a user and know my password when I enter my password then I can log in to the app.
