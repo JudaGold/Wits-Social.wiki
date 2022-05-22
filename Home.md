@@ -37,7 +37,8 @@ Chatter
 * As an existing user, I can login to see my posts and the posts of those I am following.
 * As a logged in user of the app, I can press a button to follow another existing user.
 * As a logged in user, I can launch the app without logging in to use it.
-* As a logged in user, I can press a picture in a post to enlarge it.   
+* As a logged in user, I can press a picture in a post to enlarge it. 
+* As a logged in user, I can scroll down to refresh my feed.
 
 
 From Sprint 2:
@@ -64,7 +65,8 @@ From Sprint 1:
 * Given I am a existing user, when I login I should be able to see mine and my followees posts on my timeline.
 * Given I am a logged in user, when I press the follow button I should be able to follow another existing user.
 * Given I am a logged in user, I should be able to launch the app without having to login again.
-*Given I am a logged in user, when I press a picture in a post, I should be able to enlarge it.
+* Given I am a logged in user, when I press a picture in a post, I should be able to enlarge it.
+* Given I am a logged in user, when I scroll down I should be able to refresh my feed.
 
 From Sprint 2:
 * Given I am a logged-in user, when I click on my profile picture icon then I can edit my profile.
