@@ -31,6 +31,16 @@ Chatter
 
 **User Stories:**
 
+* As a logged in user, I can type in the search bar to look for other users.
+* As a logged in user, I can press other user’s username in the search bar to see their feed.
+* As a logged in user, I can add a picture’s URL to post the picture.
+* As an existing user, I can login to see my posts and the posts of those I am following.
+* As a logged in user of the app, I can press a button to follow another existing user.
+* As a logged in user, I can launch the app without logging in to use it.
+* As a logged in user, I can press a picture in a post to enlarge it.   
+
+
+From Sprint 2:
 * As a logged in user, I can click on the profile picture icon to edit my profile.
 * As a logged in user, I can click the “+” button to create a post.
 * As an authorised user, I can log in to view my feed.
@@ -48,6 +58,15 @@ From Sprint 1:
 
 **User Acceptance Tests:**
 
+* Given I am a logged in user, when I type in the search bar I should be able to search for other users.
+* Given I am a logged in user, when I press other user’s usernames in the search bar then I should be able to see their feed.
+* Given I am a logged in user, when I add a picture’s URL I should be able to post the picture.
+* Given I am a existing user, when I login I should be able to see mine and my followees posts on my timeline.
+* Given I am a logged in user, when I press the follow button I should be able to follow another existing user.
+* Given I am a logged in user, I should be able to launch the app without having to login again.
+*Given I am a logged in user, when I press a picture in a post, I should be able to enlarge it.
+
+From Sprint 2:
 * Given I am a logged-in user, when I click on my profile picture icon then I can edit my profile.
 * Given I am a logged-in user, when I click the "+" button then I can create a text post.
 * Given I am an authorized user when I log in then I can see my feed.
