@@ -47,7 +47,7 @@ From Sprint 2:
 * As a logged in user, I can click on the “Post” button to post the text post on my feed.
 * As a new user of the app, when signing up I can add a picture to be saved as my profile picture.
 * As a logged in user, I can click the ‘Save’ button to save my profile. 
-* As a logged in user, I can click my profile picture icon to see my profile. 
+* As a logged in user, I can click my profile picture icon to see my profile.
 
 From Sprint 1:
 * As an authorised person, I can sign-up to get an account.
