@@ -42,10 +42,10 @@ Chatter
 * Database provides user list
 * Interface displays user searched for
  
-![Software Architecture](https://user-images.githubusercontent.com/102577630/166474115-31e3da0b-cefc-4
-![SPRINT 3 HIGH LEVEL](https://user-images.githubusercontent.com/102577630/169770089-58abb541-9042-4092-8727-00b047133569.png)
-c75-ab00-d9a755f71656.png)
+![Software Architecture](https://user-images.githubusercontent.com/102577630/166474115-31e3da0b-cefc-4c75-ab00-d9a755f71656.png)
 
+
+![SPRINT 3 HIGH LEVEL](https://user-images.githubusercontent.com/102577630/169771563-8bc503d9-4239-4315-ba32-1e50cd09e703.png)
 
 **User Stories:**
 
