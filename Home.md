@@ -12,12 +12,20 @@ Chatter
 * Database stores post data
 * Interface displays user post and feed
 
+* User can post pictures via a URL
+* Database stores post details
+* Interface displays post
+
 * User can like and comment post
 * Database stores user's liked posts and comments
 * Interface displays post likes and comments
 
 * User can view profile
 * Interface displays the user's profile and feed
+
+* User can view other user's profiles
+* Database provides user info
+* Interface displays user profile
 
 * User can edit profile
 * Database updates new user info
@@ -26,8 +34,18 @@ Chatter
 * User can add/change profile picture
 * Database stores image details
 * Interface displays profile with profile picture
+
+* User can follow other users
+* Database updates user following
+
+* User can search for users
+* Database provides user list
+* Interface displays user searched for
  
-![Software Architecture](https://user-images.githubusercontent.com/102577630/166474115-31e3da0b-cefc-4c75-ab00-d9a755f71656.png)
+![Software Architecture](https://user-images.githubusercontent.com/102577630/166474115-31e3da0b-cefc-4
+![SPRINT 3 HIGH LEVEL](https://user-images.githubusercontent.com/102577630/169770089-58abb541-9042-4092-8727-00b047133569.png)
+c75-ab00-d9a755f71656.png)
+
 
 **User Stories:**
 
