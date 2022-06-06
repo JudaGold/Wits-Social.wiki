@@ -86,7 +86,7 @@ From Sprint 1:
 * As an authorised user, I should be able to login to the app using only my username and password.
 * As an authorised user, I can click on “forget password” to recover my password.
 
-**User Acceptance Tests:**
+**Sprint 4 User Acceptance Tests:**
 1.	Given I am a logged in user, when I press the “Following” tab in my home page I should be to see the people I am following. 
 2.	Given I am a logged in user, when I press a picture in a post, I should be able to enlarge it.
 3.	Given I am a logged in user, I should be able to launch the app without having to login again.
