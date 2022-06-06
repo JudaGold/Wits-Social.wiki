@@ -56,7 +56,9 @@
 
 # DOCUMENTATION WIKI
 
-### **Sprint 4 User Stories:**
+## USER STORIES
+
+### From Sprint 4
 1.	As a logged in user, I can press the “Following” tab in my home page to see the people I am following.
 2.	As a logged in user, I can press a picture in a post to enlarge it.   
 3.	As a logged in user, I can launch the app without logging in to use it.
