@@ -1,5 +1,6 @@
-Chatter 
-ARCHITECTURE WIKI
+# Chatter 
+
+## ARCHITECTURE WIKI
 
 * User can sign up or login
 * Database stores and verifies user details
@@ -53,8 +54,9 @@ ARCHITECTURE WIKI
 ![HIGH LEVEL SPRINT 4](https://user-images.githubusercontent.com/102577630/172136631-fd035cbf-8815-4fa5-9395-f331b7b3f589.png)
 
 
-DOCUMENTATION WIKI
-**Sprint 4 User Stories:**
+# DOCUMENTATION WIKI
+
+### **Sprint 4 User Stories:**
 1.	As a logged in user, I can press the “Following” tab in my home page to see the people I am following.
 2.	As a logged in user, I can press a picture in a post to enlarge it.   
 3.	As a logged in user, I can launch the app without logging in to use it.
@@ -66,7 +68,7 @@ DOCUMENTATION WIKI
 9.	As a logged in user, I can tap and hold my posts to edit it.
 10.	As a logged in user, I can tap and hold a post to see versions of the post.
 
-From Sprint 3:
+### From Sprint 3:
 * As a logged in user, I can type in the search bar to look for other users.
 * As a logged in user, I can press other user’s username in the search bar to see their feed.
 * As a logged in user, I can add a picture’s URL to post the picture.
@@ -77,7 +79,7 @@ From Sprint 3:
 * As a logged in user, I can scroll down to refresh my feed.
 
 
-From Sprint 2:
+### From Sprint 2:
 * As a logged in user, I can click on the profile picture icon to edit my profile.
 * As a logged in user, I can click the “+” button to create a post.
 * As an authorised user, I can log in to view my feed.
@@ -86,14 +88,16 @@ From Sprint 2:
 * As a logged in user, I can click the ‘Save’ button to save my profile. 
 * As a logged in user, I can click my profile picture icon to see my profile.
 
-From Sprint 1:
+### From Sprint 1:
 * As an authorised person, I can sign-up to get an account.
 * As a new user of the app, I want to be able to create an account using my details.
 * As an authorised person, I can login to access my account.
 * As an authorised user, I should be able to login to the app using only my username and password.
 * As an authorised user, I can click on “forget password” to recover my password.
 
-**Sprint 4 User Acceptance Tests:**
+## USER ACCEPTANCE TESTS
+
+### From Sprint 4
 1.	Given I am a logged in user, when I press the “Following” tab in my home page I should be to see the people I am following. 
 2.	Given I am a logged in user, when I press a picture in a post, I should be able to enlarge it.
 3.	Given I am a logged in user, I should be able to launch the app without having to login again.
@@ -105,7 +109,7 @@ From Sprint 1:
 9.	Given I am a logged in user, when I tap and hold my posts I should be able to edit it.
 10.	Given I am a logged in user, when I tap and hold a post I should be able to see versions of the post.
 
-From Sprint 3:
+### From Sprint 3:
 * Given I am a logged in user, when I type in the search bar I should be able to search for other users.
 * Given I am a logged in user, when I press other user’s usernames in the search bar then I should be able to see their feed.
 * Given I am a logged in user, when I add a picture’s URL I should be able to post the picture.
@@ -115,7 +119,7 @@ From Sprint 3:
 * Given I am a logged in user, when I press a picture in a post, I should be able to enlarge it.
 * Given I am a logged in user, when I scroll down I should be able to refresh my feed.
 
-From Sprint 2:
+### From Sprint 2:
 * Given I am a logged-in user, when I click on my profile picture icon then I can edit my profile.
 * Given I am a logged-in user, when I click the "+" button then I can create a text post.
 * Given I am an authorized user when I log in then I can see my feed.
@@ -125,7 +129,7 @@ From Sprint 2:
 * Given I am a logged-in user , when I click on my profile picture icon I should be able to see my profile.
 
 
-From Sprint 1:
+### From Sprint 1:
 
 * Given I am an authorized user when I click on "forget password" then I can change my password.
 * Given I am a user and know my password when I enter my password then I can log in to the app.
