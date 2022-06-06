@@ -47,8 +47,19 @@ Chatter
 
 ![SPRINT 3 HIGH LEVEL](https://user-images.githubusercontent.com/102577630/169771563-8bc503d9-4239-4315-ba32-1e50cd09e703.png)
 
-**User Stories:**
+**Sprint 4 User Stories:**
+1.	As a logged in user, I can press the “Following” tab in my home page to see the people I am following.
+2.	As a logged in user, I can press a picture in a post to enlarge it.   
+3.	As a logged in user, I can launch the app without logging in to use it.
+4.	As a logged in user, I can press the “Posts” tab in my home page to see my posts and of those I am following.
+5.	As a logged in user, I can press the “Followers” tab in my home page to see my followers.
+6.	As a logged in user, I can add a picture’s URL to post the picture.
+7.	As a logged in user who is following another user, I can press the “unfollow” button on their profile to unfollow them.
+8.	As an existing user, I can receive push notifications to see new posts from the users I follow. 
+9.	As a logged in user, I can tap and hold my posts to edit it.
+10.	As a logged in user, I can tap and hold a post to see versions of the post.
 
+From Sprint 3:
 * As a logged in user, I can type in the search bar to look for other users.
 * As a logged in user, I can press other user’s username in the search bar to see their feed.
 * As a logged in user, I can add a picture’s URL to post the picture.
@@ -76,7 +87,18 @@ From Sprint 1:
 * As an authorised user, I can click on “forget password” to recover my password.
 
 **User Acceptance Tests:**
+1.	Given I am a logged in user, when I press the “Following” tab in my home page I should be to see the people I am following. 
+2.	Given I am a logged in user, when I press a picture in a post, I should be able to enlarge it.
+3.	Given I am a logged in user, I should be able to launch the app without having to login again.
+4.	Given I am a logged in user, when I press the “Posts” tab in my home page I should be able to see my posts and of those 	I am following. 
+5.	Given I am a logged in user, when I press the “Followers” tab in my home page I should be able to see my followers.
+6.	Given I am a logged in user, when I add a picture’s URL I should be able to post the picture.
+7.	Given I am a logged in user following another user, I should be able to press the “unfollow” button on their profile to unfollow them.
+8.	Given I am an existing user, when I receive push notifications I should be able to see new posts from the users I follow. 
+9.	Given I am a logged in user, when I tap and hold my posts I should be able to edit it.
+10.	Given I am a logged in user, when I tap and hold a post I should be able to see versions of the post.
 
+From Sprint 3:
 * Given I am a logged in user, when I type in the search bar I should be able to search for other users.
 * Given I am a logged in user, when I press other user’s usernames in the search bar then I should be able to see their feed.
 * Given I am a logged in user, when I add a picture’s URL I should be able to post the picture.
