@@ -1,4 +1,5 @@
-Chatter
+Chatter 
+ARCHITECTURE WIKI
 
 * User can sign up or login
 * Database stores and verifies user details
@@ -15,6 +16,10 @@ Chatter
 * User can post pictures via a URL
 * Database stores post details
 * Interface displays post
+
+* User can edit post
+* Database updates new post details
+* Interface displays edited post
 
 * User can like and comment post
 * Database stores user's liked posts and comments
@@ -45,8 +50,10 @@ Chatter
 ![Software Architecture](https://user-images.githubusercontent.com/102577630/166474115-31e3da0b-cefc-4c75-ab00-d9a755f71656.png)
 
 
-![SPRINT 3 HIGH LEVEL](https://user-images.githubusercontent.com/102577630/169771563-8bc503d9-4239-4315-ba32-1e50cd09e703.png)
+![HIGH LEVEL SPRINT 4](https://user-images.githubusercontent.com/102577630/172136631-fd035cbf-8815-4fa5-9395-f331b7b3f589.png)
 
+
+DOCUMENTATION WIKI
 **Sprint 4 User Stories:**
 1.	As a logged in user, I can press the “Following” tab in my home page to see the people I am following.
 2.	As a logged in user, I can press a picture in a post to enlarge it.   
