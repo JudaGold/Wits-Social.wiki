@@ -1,6 +1,8 @@
 # ARCHIECTURAL VIEWPOINTS:
 
 ## 1. HIGH LEVEL ARCHITECTURE
+![image](https://user-images.githubusercontent.com/65288007/189392272-90da9718-ec88-463e-9d25-ef41fe74b199.png)
+
 
 ## 2. LOGICAL VIEW
 
