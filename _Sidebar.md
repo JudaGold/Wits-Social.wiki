@@ -1,11 +1,13 @@
 # ARCHIECTURAL VIEWPOINTS:
 
-## 1. LOGICAL VIEW
-### i. Class Diagram
+## 1. HIGH LEVEL ARCHITECTURE
+
+## 2. LOGICAL VIEW
+
+### i. CLASS DIAGRAM:
 ![Class Diagram Sprint 4](https://user-images.githubusercontent.com/102577630/172144223-318c4a8f-5f9b-40a3-b1e8-f15456c42706.png)
 
-### ii. State Diagram
-
+### ii. STATE DIAGRAM
 ![Add Post State Machine Diagram drawio](https://user-images.githubusercontent.com/102577630/172152376-0865e874-b4fd-47a3-900d-8ead0e3e61d7.png)
 ![Profile Picture State Machine Diagram drawio](https://user-images.githubusercontent.com/102577630/172152387-ef86d254-2c2d-4c00-b35a-05dec553316a.png)
 ![Refresh Page State Machine Diagram drawio](https://user-images.githubusercontent.com/102577630/172152391-b198776c-60cf-4ddf-9e36-139d9e62e7d9.png)
@@ -13,21 +15,21 @@
 ![Tabs State Machine Diagram drawio](https://user-images.githubusercontent.com/102577630/172152405-e0643513-5a86-44cb-bff1-b77db97c5386.png)
 
 ## 2. DEVELOPMENT VIEW
-### i. Component Diagram
+
+### i. COMPONENT DIAGRAM:
 ![Component Diagram Sprint 4](https://user-images.githubusercontent.com/102577630/172144279-804794d7-1a90-41b2-bbd4-b5e813db18b5.png)
 
 
 ## 3. PROCESS VIEW
-### i. Sequence Diagram
+
+### i. SEQUENCE DIAGRAM
 ![Add Post Sequence Diagram drawio(1)](https://user-images.githubusercontent.com/102577630/172152457-392db9fb-a261-49df-a71c-65ebe3f7870c.png)
 ![Profile Picture Icon Sequence Diagram drawio(1)](https://user-images.githubusercontent.com/102577630/172152512-2112f2ea-3c35-4f47-a74c-3e69754ff70f.png)
 ![Refresh Page Sequence Diagram drawio(1)(1)](https://user-images.githubusercontent.com/102577630/172153126-ced87cfb-628f-49ae-a84d-0d8c9856f3c2.png)
 ![Search Bar Sequence Diagram drawio(1)](https://user-images.githubusercontent.com/102577630/172152524-2e5be071-d785-4964-bbe1-2d7794d23ae6.png)
 ![Tabs Sequence Diagram drawio](https://user-images.githubusercontent.com/102577630/172152535-fb380c12-4d7e-4006-b773-d132b0b5f009.png)
 
-
-
-# ii. Activity Diagram
+# ii. ACTIVITY DIAGRAM
 ![Add Post Activity Diagram drawio](https://user-images.githubusercontent.com/102577630/172152569-bdb859e5-cb5a-45bb-b9d1-291061a24f53.png)
 ![Profile Pictue Activity Diagram drawio](https://user-images.githubusercontent.com/102577630/172152670-2621d782-3503-4d61-b267-da0f29e40d4a.png)
 ![Refresh Page Activity Diagram drawio](https://user-images.githubusercontent.com/102577630/172152676-efd817d0-7dba-41f3-98a7-851e4ad90f50.png)
@@ -35,7 +37,8 @@
 ![Tabs Activity Diagram drawio](https://user-images.githubusercontent.com/102577630/172152688-377d2e5e-7fc4-49a2-974a-8d4de16d613e.png)
 
 ## 4. PHYSICAL VIEW
-### i. Deployment Diagram
+
+### i. DEPLOYMENT DIAGRAM
 ![deployment drawio](https://user-images.githubusercontent.com/102577630/172152768-836d02e1-16d1-455c-b4bf-be9454bde9c8.png)
 
 
