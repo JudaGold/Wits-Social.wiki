@@ -7,7 +7,8 @@
 ## 2. LOGICAL VIEW
 
 ### i. CLASS DIAGRAM:
-![Class Diagram Sprint 4](https://user-images.githubusercontent.com/102577630/172144223-318c4a8f-5f9b-40a3-b1e8-f15456c42706.png)
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/65288007/192513500-1d5873bb-6780-4f0d-8abe-ad33743c4886.png)
+
 
 ### ii. STATE DIAGRAM
 ![Add Post State Machine Diagram drawio](https://user-images.githubusercontent.com/102577630/172152376-0865e874-b4fd-47a3-900d-8ead0e3e61d7.png)
