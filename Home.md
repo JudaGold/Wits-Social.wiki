@@ -59,6 +59,15 @@
 * Add tags (hashtags) and be able to search for them.
 
 
+### Semester 2 (Sprint 2):
+* Implement hashtags.
+* Show the number of replies on a post.
+* Implement the functionality for hyperlinks.
+* Change the icon on a post button.
+* Fix reply box.
+* Image url.
+
+
 
 # DOCUMENTATION WIKI
 
@@ -109,6 +118,16 @@
 * As a logged in user, I can bookmark a post when I press the ‘favourite’ button.
 
 
+### Semester 2 (Sprint 2):
+* As a logged in user, I can add tags to my post when I use hashtags.
+* As a logged in user, I can post an image when I enter the image’s url on my post.
+* As a logged in user, I can see the number of posts I have posted when I access a tab.
+* As a logged in user, I can post a hyperlink when I create a post.
+* As a logged in user, I can see the number of replies to a post when I view the post.
+* As a logged in user, I can be redirected to a website when I click on a hyperlink in a post.
+
+
+
 
 ## USER ACCEPTANCE TESTS:
 
@@ -153,5 +172,14 @@
 * Given that I am a logged in user, I should be able to click on a post to reply to it.
 * Given that I am a logged in user, I should be able to click “’my favourites’” button in my bio to view my favourite posts.
 * Given that I am a logged in user, I should be able to click ‘favourite’ button to bookmark a post.
+
+### Semester 2 (Sprint 2):
+* Given that I am a logged in user, I should be able to use hashtags to tag my posts.
+* Given that I am a logged in user, I should be able to enter an image’s url on my post to post an image.
+* Given that I am a logged in user, I should be able to access a tab to see the number of posts I have made.
+* Given that I am a logged in user, I should be able to create a post to post a hyperlink.
+* Given that I am a logged in user, I should be able to view a post to see the number of replies to it.
+* Given that I am a logged in user, I should be able to click on a hyperlink post to be redirected to a website.
+
 
 
