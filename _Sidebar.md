@@ -1,7 +1,8 @@
 # ARCHIECTURAL VIEWPOINTS:
 
 ## 1. HIGH LEVEL ARCHITECTURE
-![image](https://user-images.githubusercontent.com/65288007/189392272-90da9718-ec88-463e-9d25-ef41fe74b199.png)
+![Chatter High-LvL DIagram drawio(1)](https://user-images.githubusercontent.com/65288007/195421256-ace107a1-ecea-4c48-afbd-6603ab298855.png)
+
 
 
 ## 2. LOGICAL VIEW
@@ -18,6 +19,11 @@
 ![Tabs State Machine Diagram drawio](https://user-images.githubusercontent.com/102577630/172152405-e0643513-5a86-44cb-bff1-b77db97c5386.png)
 ![Favourite State Machine ](https://user-images.githubusercontent.com/65288007/192513643-6e72013b-3b09-4d5e-900d-9be572f30ae4.png)
 ![Reply state machine diagram](https://user-images.githubusercontent.com/65288007/192513657-007d45e2-c49c-450e-a29c-a9467a9fa674.png)
+![Block state diagram](https://user-images.githubusercontent.com/65288007/1
+![Favourites tab state diagram](https://user-images.githubusercontent.com/65288007/195421333-2a912a21-c921-4833-9c1a-56373b6573be.png)
+95421300-8eaa60a2-8cd2-4276-8777-e5d456a1dcd3.png)
+![Hashtag state diagram](https://user-images.githubusercontent.com/65288007/195421361-e1b06905-c9ee-43ba-ba6c-749d8c5314c8.png)
+![Unblock state diagram](https://user-images.githubusercontent.com/65288007/195421558-ca001ab9-ba24-4572-b084-748b2671e174.png)
 
 
 ## 2. DEVELOPMENT VIEW
@@ -34,6 +40,11 @@
 ![Search Bar Sequence Diagram drawio(1)](https://user-images.githubusercontent.com/102577630/172152524-2e5be071-d785-4964-bbe1-2d7794d23ae6.png)
 ![Tabs Sequence Diagram drawio](https://user-images.githubusercontent.com/102577630/172152535-fb380c12-4d7e-4006-b773-d132b0b5f009.png)
 ![Hashtag Sequence Diagram](https://user-images.githubusercontent.com/65288007/192513889-45bd476d-83d6-4a49-aa81-623bd2e540ac.png)
+![Block Sequence Diagram](https://user-images.githubusercontent.com/65288007/195421600-6f4e9318-0322-48f4-a942-8183bd92bc40.png)
+![Favourites Tab Sequence Diagram](https://user-images.githubusercontent.com/65288007/195421617-7289811d-e345-46f9-90ee-4e377915a0db.png)
+![Hashtag Sequence Diagram](https://user-images.githubusercontent.com/65288007/195421653-c8cf0731
+![Unblock Sequence Diagram](https://user-images.githubusercontent.com/65288007/195421719-91841873-902e-44d2-9565-14c307018c11.png)
+-3556-4c95-a0ab-897d553a76ad.png)
 
 # ii. ACTIVITY DIAGRAM
 ![Add Post Activity Diagram drawio](https://user-images.githubusercontent.com/102577630/172152569-bdb859e5-cb5a-45bb-b9d1-291061a24f53.png)
@@ -42,7 +53,13 @@
 ![Search Bar Activity Diagram drawio](https://user-images.githubusercontent.com/102577630/172152683-f040b038-26b7-4568-bcab-f1c2528bb372.png)
 ![Tabs Activity Diagram drawio](https://user-images.githubusercontent.com/102577630/172152688-377d2e5e-7fc4-49a2-974a-8d4de16d613e.png)
 ![Favourite Activity Diagram drawio(3)](https://user-images.githubusercontent.com/65288007/192514062-3810d99e-4f18-4722-94e5-a4e9498c9f4c.png)
-![Reply Activity Diagram](https://user-images.githubusercontent.com/65288007/192514100-ee774e3c-3d9c-4ee2-9b3f-9744d40125d7.png)
+![Reply Activity Diagram](https://user-images.githubusercontent.com/65288007/192514100-ee774e3c-3d9c-4ee2-9b3f-9744d
+![Block Activity Diagram](https://user-images.githubusercontent.com/65288007/195421745-e9d06858-a156-47db-a398-2872fe18dac8.png)
+40125d7.png)
+![Favourites Tab Activity Diagram](https://user-images.githubusercontent.com/65288007/195421769-acfcab59-c047-42d7-96a6-6bbcdc2d533d.png)
+![Hashtags Activity Diagram](https://user-images.githubusercontent.com/65288007/195421792-f7053fa6-da2b-47c7-8992-7aed2cf2eba5.png)
+![Unblock Activity Diagram](https://user-images.githubusercontent.com/65288007/195421811-1bb1c13e-af14-4c6a-bf8e-3c505628a81f.png)
+
 
 ## 4. PHYSICAL VIEW
 
@@ -51,5 +68,5 @@
 
 
 ## 5. USE-CASE 
-![use case drawio](https://user-images.githubusercontent.com/65288007/192514208-434a2c10-89b5-4fc1-b156-c76cdcda2ec7.png)
+![use case drawio](https://user-images.githubusercontent.com/65288007/195421842-1d9b57a8-ec70-41dc-bf4f-ebd895c36cb2.png)
 
