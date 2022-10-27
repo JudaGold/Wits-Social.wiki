@@ -67,6 +67,21 @@
 * Fix reply box.
 * Image url.
 
+### Semester 2 (Sprint 3):
+* Block/ unblock other users. 
+* Search for hashtags.
+* See all posts of a hashtag when you click on it. 
+* Have a favourites tab.
+
+### Semester 2 (Sprint 4):
+* Implement blocked lists. 
+* Prevent one from seeing a profile if they are blocked.
+* Download all the posts you have made to a json/ text file with time, date, likes, following and followers. 
+* Download all favourite posts to a separate json/ text file.
+* Implement and option to delete a profile.
+* User must have an option to post GIFs.
+* To upload an image- use a URL/ upload from camera.
+
 
 
 # DOCUMENTATION WIKI
@@ -126,7 +141,21 @@
 * As a logged in user, I can see the number of replies to a post when I view the post.
 * As a logged in user, I can be redirected to a website when I click on a hyperlink in a post.
 
+### Semester 2 (Sprint 3):
+* As a logged in user, I can block other users when I click the ‘block’ button on their profile.
+* As a logged in user, I can unblock other users when I click the ‘unblock’ button on their profile.
+* As a logged in user, I can see posts with a certain hashtag when I search for that hashtag.
+* As a logged in user, I can prevent someone from seeing my profile when I block them.
+* As a logged in user, I can see all the posts with hashtag when I click on the hashtag.
+* As a logged in user, I can see my favourite posts when I click the favourites tab.
 
+### Semester 2 (Sprint 4):
+* As a logged in user, I can upload GIFs from my phone when I click upload GIF.
+* As a logged in user, I can upload pictures from my phone when I click upload picture.
+* As a logged in user, I can take a picture and post it when I click take picture.
+* As a logged in user, I can see my blocked list when I click my blocked list in my bio page.
+* As a logged in user, I can download my posts/ followers posts/ following posts/ favourite posts when I click download my information on my bio page.
+* As a logged in user, I can delete my user profile when I click delete my user profile.
 
 
 ## USER ACCEPTANCE TESTS:
@@ -165,7 +194,6 @@
 * Given I am a user and know my password when I enter my password then I can log in to the app.
 
 ### Semester 2 (Sprint 1):
-
 * Given that I am a logged in user, I should be able to go to the main page to see all my replies.
 * Given that I am a logged in user, I should be able to click on a post to see all replies related to the post.
 * Given that I am a logged in user, I should be able to click on a reply (post) to reply to it.
@@ -180,6 +208,23 @@
 * Given that I am a logged in user, I should be able to create a post to post a hyperlink.
 * Given that I am a logged in user, I should be able to view a post to see the number of replies to it.
 * Given that I am a logged in user, I should be able to click on a hyperlink post to be redirected to a website.
+
+### Semester 2 (Sprint 3):
+* Given that I am a logged in user, I should be able to click a ‘block’ button on another user’s profile to block them.
+* Given that I am a logged in user, I should be able to click a ‘unblock’ button on another user’s profile to unblock them.
+* Given that I am a logged in user, I should be able to search for a hashtag to see all posts under the hashtag.
+* Given that I am a logged in user, I should be able to block another user to prevent them from seeing my profile.
+* Given that I am a logged in user, I should be able to click on a hashtag to see all posts with that hashtag.
+* Given that I am a logged in user, I should be able to click the favourites tab to see all my favourite posts.
+
+### Semester 2 (Sprint 4):
+* Given that I am a logged in user, I should be able to click upload GIF to upload GIFs from my phone.
+* Given that I am a logged in user, I should be able to click upload picture to upload picture from my phone.
+* Given that I am a logged in user, I should be able to click take picture to take a picture and post it.
+* Given that I am a logged in user, I should be able to click my blocked list in my bio page to see my blocked list.
+* Given that I am a logged in user, I should be able to click download my information on my bio page to download all my posts/ / followers posts/ following posts/ favourite posts.
+* Given that I am a logged in user, I should be able to click delete my user profile to delete my user profile.
+
 
 
 
