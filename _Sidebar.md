@@ -1,15 +1,14 @@
 # ARCHIECTURAL VIEWPOINTS:
 
 ## 1. HIGH LEVEL ARCHITECTURE
-![Chatter High-LvL DIagram drawio(1)](https://user-images.githubusercontent.com/65288007/195421256-ace107a1-ecea-4c48-afbd-6603ab298855.png)
+![Chatter High-LvL DIagram drawio(1)(1)](https://user-images.githubusercontent.com/65288007/198330599-b6b70876-9199-4e41-ac0b-33368268e5df.png)
 
 
 
 ## 2. LOGICAL VIEW
 
 ### i. CLASS DIAGRAM:
-![Untitled Diagram drawio](https://user-images.githubusercontent.com/65288007/192513500-1d5873bb-6780-4f0d-8abe-ad33743c4886.png)
-
+![Class Diagram drawio](https://user-images.githubusercontent.com/65288007/198330711-c63bc459-e1c7-4491-8a85-daa99117b910.png)
 
 ### ii. STATE DIAGRAM
 ![Add Post State Machine Diagram drawio](https://user-images.githubusercontent.com/102577630/172152376-0865e874-b4fd-47a3-900d-8ead0e3e61d7.png)
@@ -24,12 +23,16 @@
 95421300-8eaa60a2-8cd2-4276-8777-e5d456a1dcd3.png)
 ![Hashtag state diagram](https://user-images.githubusercontent.com/65288007/195421361-e1b06905-c9ee-43ba-ba6c-749d8c5314c8.png)
 ![Unblock state diagram](https://user-images.githubusercontent.com/65288007/195421558-ca001ab9-ba24-4572-b084-748b2671e174.png)
+![Add Post state diagram](https://user-images.githubusercontent.com/65288007/198330816-8b19e0c8-a550-4189-b336-12d0ffc045a9.png)
+![Blocked users state diagram](https://user-images.githubusercontent.com/65288007/198330846-fa075d4a-42d2-4e31-b917-81eb8a65951f.png)
+![Delete profile state diagram](https://user-images.githubusercontent.com/65288007/198330877-36d58834-100e-4b8b-9906-62d34d9c3ad5.png)
+![Download profile state diagram](https://user-images.githubusercontent.com/65288007/198330910-0a30ae7b-ae3f-4f8d-a7fb-b43520e508dc.png)
 
 
 ## 2. DEVELOPMENT VIEW
 
 ### i. COMPONENT DIAGRAM:
-![Picture1](https://user-images.githubusercontent.com/65288007/192513808-fc679277-4d76-41af-bfe4-f694241faaf9.png)
+![Component Diagram](https://user-images.githubusercontent.com/65288007/198330970-dafddcb1-1cf6-477d-9e39-65e0e9b9a579.jpg)
 
 ## 3. PROCESS VIEW
 
@@ -45,6 +48,15 @@
 ![Hashtag Sequence Diagram](https://user-images.githubusercontent.com/65288007/195421653-c8cf0731
 ![Unblock Sequence Diagram](https://user-images.githubusercontent.com/65288007/195421719-91841873-902e-44d2-9565-14c307018c11.png)
 -3556-4c95-a0ab-897d553a76ad.png)
+![Add Text Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331060-bfb1b3aa-0aeb-4270-b39c-0aadd636525d.png)
+![Blocked Users Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331082-ba107500-6f87-404d-ab0a-85a2892de040.png)
+![Delete Profile Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331110-4a2ab23b-cd7e-43ef-81ff-ed2748d1c779.png)
+![Download Profile Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331121-d0520254-3ceb-4de5
+![GIFs Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331161-9afffef1-bd6a-464d-8175-c967f3e2bd02.png)
+-9361-4e5228a
+![Take Picture Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331189-d453134d-c6e2-4ac2-a513-ed263b57cd2c.png)
+d46a5.png)
+![Uploads Picture Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331212-c7f26b73-071e-4867-bd2d-007b2ef7f7e4.png)
 
 # ii. ACTIVITY DIAGRAM
 ![Add Post Activity Diagram drawio](https://user-images.githubusercontent.com/102577630/172152569-bdb859e5-cb5a-45bb-b9d1-291061a24f53.png)
@@ -59,6 +71,10 @@
 ![Favourites Tab Activity Diagram](https://user-images.githubusercontent.com/65288007/195421769-acfcab59-c047-42d7-96a6-6bbcdc2d533d.png)
 ![Hashtags Activity Diagram](https://user-images.githubusercontent.com/65288007/195421792-f7053fa6-da2b-47c7-8992-7aed2cf2eba5.png)
 ![Unblock Activity Diagram](https://user-images.githubusercontent.com/65288007/195421811-1bb1c13e-af14-4c6a-bf8e-3c505628a81f.png)
+![Add Post Activity Diagram](https://user-images.githubusercontent.com/65288007/198331257-4df797cc-971b-4b55-9eac-84aae163f64d.png)
+![Blocked Users Activity Diagram](https://user-images.githubusercontent.com/65288007/198331286-5e12aa8a-bdb0-4dd8-9d00-9a43baed72b6.png)
+![Delete Profile Activity Diagram](https://user-images.githubusercontent.com/65288007/198331314-be470866-aeb7-43f7-8c18-adf9dd74da83.png)
+![Download Profile Activity Diagram](https://user-images.githubusercontent.com/65288007/198331334-2f4d8464-5be9-4713-aa20-690325eb68fa.png)
 
 
 ## 4. PHYSICAL VIEW
@@ -68,5 +84,6 @@
 
 
 ## 5. USE-CASE 
-![use case drawio](https://user-images.githubusercontent.com/65288007/195421842-1d9b57a8-ec70-41dc-bf4f-ebd895c36cb2.png)
+![use case drawio](https://user-images.githubusercontent.com/65288007/198331424-93e670ea-eced-4a48-b85d-3faa33311a48.png)
+
 
