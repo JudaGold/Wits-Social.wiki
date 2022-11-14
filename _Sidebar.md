@@ -18,9 +18,8 @@
 ![Tabs State Machine Diagram drawio](https://user-images.githubusercontent.com/102577630/172152405-e0643513-5a86-44cb-bff1-b77db97c5386.png)
 ![Favourite State Machine ](https://user-images.githubusercontent.com/65288007/192513643-6e72013b-3b09-4d5e-900d-9be572f30ae4.png)
 ![Reply state machine diagram](https://user-images.githubusercontent.com/65288007/192513657-007d45e2-c49c-450e-a29c-a9467a9fa674.png)
-![Block state diagram](https://user-images.githubusercontent.com/65288007/1
+![Block state diagram](https://user-images.githubusercontent.com/65288007/195421300-8eaa60a2-8cd2-4276-8777-e5d456a1dcd3.png)
 ![Favourites tab state diagram](https://user-images.githubusercontent.com/65288007/195421333-2a912a21-c921-4833-9c1a-56373b6573be.png)
-95421300-8eaa60a2-8cd2-4276-8777-e5d456a1dcd3.png)
 ![Hashtag state diagram](https://user-images.githubusercontent.com/65288007/195421361-e1b06905-c9ee-43ba-ba6c-749d8c5314c8.png)
 ![Unblock state diagram](https://user-images.githubusercontent.com/65288007/195421558-ca001ab9-ba24-4572-b084-748b2671e174.png)
 ![Add Post state diagram](https://user-images.githubusercontent.com/65288007/198330816-8b19e0c8-a550-4189-b336-12d0ffc045a9.png)
