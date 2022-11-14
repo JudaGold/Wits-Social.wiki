@@ -44,17 +44,14 @@
 ![Hashtag Sequence Diagram](https://user-images.githubusercontent.com/65288007/192513889-45bd476d-83d6-4a49-aa81-623bd2e540ac.png)
 ![Block Sequence Diagram](https://user-images.githubusercontent.com/65288007/195421600-6f4e9318-0322-48f4-a942-8183bd92bc40.png)
 ![Favourites Tab Sequence Diagram](https://user-images.githubusercontent.com/65288007/195421617-7289811d-e345-46f9-90ee-4e377915a0db.png)
-![Hashtag Sequence Diagram](https://user-images.githubusercontent.com/65288007/195421653-c8cf0731
+![Hashtag Sequence Diagram](https://user-images.githubusercontent.com/65288007/195421653-c8cf0731-3556-4c95-a0ab-897d553a76ad.png)
 ![Unblock Sequence Diagram](https://user-images.githubusercontent.com/65288007/195421719-91841873-902e-44d2-9565-14c307018c11.png)
--3556-4c95-a0ab-897d553a76ad.png)
 ![Add Text Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331060-bfb1b3aa-0aeb-4270-b39c-0aadd636525d.png)
 ![Blocked Users Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331082-ba107500-6f87-404d-ab0a-85a2892de040.png)
 ![Delete Profile Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331110-4a2ab23b-cd7e-43ef-81ff-ed2748d1c779.png)
-![Download Profile Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331121-d0520254-3ceb-4de5
+![Download Profile Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331121-d0520254-3ceb-4de5-9361-4e5228ad46a5.png)
 ![GIFs Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331161-9afffef1-bd6a-464d-8175-c967f3e2bd02.png)
--9361-4e5228a
 ![Take Picture Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331189-d453134d-c6e2-4ac2-a513-ed263b57cd2c.png)
-d46a5.png)
 ![Uploads Picture Sequence Diagram](https://user-images.githubusercontent.com/65288007/198331212-c7f26b73-071e-4867-bd2d-007b2ef7f7e4.png)
 
 # ii. ACTIVITY DIAGRAM
